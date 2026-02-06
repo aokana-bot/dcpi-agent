@@ -1,0 +1,11 @@
+# Core dependencies
+requests>=2.31.0
+web3>=6.15.0
+python-dotenv>=1.0.0
+
+# Optional: For advanced analysis (future expansion)
+aiohttp>=3.9.0
+pydantic>=2.5.0
+
+# Logging and utilities
+colorlog>=6.8.0

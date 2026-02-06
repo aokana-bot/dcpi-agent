@@ -1,0 +1,42 @@
+2026-02-06 13:28:07,873 - __main__ - INFO - Initializing DCPI Agent...
+2026-02-06 13:28:07,873 - core.analyzer - INFO - ProtocolAnalyzer initialized
+2026-02-06 13:28:07,873 - core.monitor - INFO - MarketMonitor initialized (interval: 60s)
+2026-02-06 13:28:07,873 - __main__ - INFO - DCPI Agent initialized successfully
+2026-02-06 13:28:07,873 - __main__ - INFO - 
+============================================================
+2026-02-06 13:28:07,873 - __main__ - INFO - Starting Protocol Analysis
+2026-02-06 13:28:07,873 - __main__ - INFO - Contract: 0x1234567890abcdef1234567890abcdef12345678
+2026-02-06 13:28:07,873 - __main__ - INFO - Network: base
+2026-02-06 13:28:07,873 - __main__ - INFO - ============================================================
+
+2026-02-06 13:28:07,873 - core.analyzer - INFO - Starting full analysis for 0x1234567890abcdef1234567890abcdef12345678
+2026-02-06 13:28:07,873 - core.analyzer - INFO - Fetching contract code: 0x1234567890abcdef1234567890abcdef12345678 on base
+2026-02-06 13:28:08,374 - core.analyzer - INFO - Successfully fetched code for 0x1234567890abcdef1234567890abcdef12345678
+2026-02-06 13:28:08,374 - core.analyzer - INFO - Starting integrity check...
+2026-02-06 13:28:08,374 - core.analyzer - INFO - Integrity check complete: safe (score: 100)
+2026-02-06 13:28:10,374 - __main__ - INFO - 
+============================================================
+2026-02-06 13:28:10,374 - __main__ - INFO - Starting Market Monitoring
+2026-02-06 13:28:10,374 - __main__ - INFO - Tokens: ETH, BTC, BASE
+2026-02-06 13:28:10,374 - __main__ - INFO - Duration: 30s
+2026-02-06 13:28:10,374 - __main__ - INFO - ============================================================
+
+2026-02-06 13:28:10,374 - core.monitor - INFO - Alert set for ETH: ±5.0%
+2026-02-06 13:28:10,374 - core.monitor - INFO - Alert set for BTC: ±5.0%
+2026-02-06 13:28:10,374 - core.monitor - INFO - Alert set for BASE: ±5.0%
+2026-02-06 13:28:10,374 - core.monitor - INFO - Fetching price for ETH/USD
+2026-02-06 13:28:10,374 - core.monitor - INFO - Price fetched: ETH = $3059.79
+2026-02-06 13:28:10,374 - core.monitor - INFO - Fetching price for BTC/USD
+2026-02-06 13:28:10,374 - core.monitor - INFO - Price fetched: BTC = $49541.67
+2026-02-06 13:28:10,375 - core.monitor - WARNING - Alert triggered for BTC
+2026-02-06 13:28:10,375 - core.monitor - INFO - Fetching price for BASE/USD
+2026-02-06 13:28:10,375 - core.monitor - INFO - Price fetched: BASE = $1.56
+2026-02-06 13:28:10,375 - core.monitor - WARNING - Alert triggered for BASE
+2026-02-06 13:29:10,375 - core.monitor - INFO - Fetching price for ETH/USD
+2026-02-06 13:29:10,375 - core.monitor - INFO - Price fetched: ETH = $2944.20
+2026-02-06 13:29:10,375 - core.monitor - INFO - Fetching price for BTC/USD
+2026-02-06 13:29:10,375 - core.monitor - INFO - Price fetched: BTC = $50837.20
+2026-02-06 13:29:10,375 - core.monitor - INFO - Fetching price for BASE/USD
+2026-02-06 13:29:10,375 - core.monitor - INFO - Price fetched: BASE = $1.52
+2026-02-06 13:29:10,375 - core.monitor - WARNING - Alert triggered for BASE
+2026-02-06 13:29:10,376 - __main__ - INFO - Monitoring duration completed
